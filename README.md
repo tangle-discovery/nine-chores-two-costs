@@ -1,6 +1,6 @@
 # EFX for four agents sharing two cost functions on nine chores
 
-The search left the general question for four agents and nine chores open. For four agents with strictly positive additive costs and at most two distinct cost functions up to scaling, Theorem A gives an allocation of nine chores that is envy-free after removing any one chore from the envious agent’s own bundle. The proof rests on two long solver runs that a second reader did not repeat. In the two-pair case, 2,976 complete allocations and 509 partial allocations constrain a possible counterexample. Both Z3 and cvc5 reported that these constraints are inconsistent. The proof was written and checked by AI agents; no person has reviewed it.
+With four different cost functions nine chores can fail: [this table](https://github.com/tangle-discovery/efx-chore-extension-tests/blob/main/side_4x9.md) has no EFX allocation. All 262,144 ways were counted again on 27 December 2026. For four agents with strictly positive additive costs and at most two distinct cost functions up to scaling, Theorem A gives an allocation of nine chores that is envy-free after removing any one chore from the envious agent’s own bundle. The proof rests on two long solver runs that a second reader did not repeat. In the two-pair case, 2,976 complete allocations and 509 partial allocations constrain a possible counterexample. Both Z3 and cvc5 reported that these constraints are inconsistent. The proof was written and checked by AI agents; no person has reviewed it.
 
 ## How to check it
 
